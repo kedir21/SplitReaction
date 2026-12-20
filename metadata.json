@@ -1,0 +1,6 @@
+{
+  "name": "SplitReact",
+  "description": "Browser-based TikTok reaction video editor that automatically combines, synchronizes, and exports two videos into a polished 9:16 vertical MP4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
